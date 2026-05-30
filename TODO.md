@@ -1,0 +1,14 @@
+- [ ] Create project folders (frondend, backend)
+- [ ] Design ERD (Spare_Part, Stock_In, Stock_Out + cardinalities)
+- [ ] Create database schema (SIMS) with MySQL tables
+- [ ] Backend setup (Node.js + Express, CRUD + session login)
+- [ ] Frontend setup (React + Tailwind, pages: SparePart, StockIn, StockOut, Reports, Logout)
+- [ ] Axios integration (frontend <-> backend)
+- [ ] Reports: daily StockOut + daily stock status
+- [ ] Cleanup permanently project configs
+
+- [ ] Create initial backend source code (express app, routes, controllers, mysql)
+- [ ] Create initial frontend source code (vite react app, router, tailwind)
+- [ ] Implement login/register + protected pages
+- [ ] Implement CRUD rules per exam spec
+- [ ] Implement daily reports endpoints + UI
